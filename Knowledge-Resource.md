@@ -1,0 +1,13 @@
+# Knowledge Resources
+
+This is an ever growing list of items of where you can learn more about machine learning. We will do our best to separate them into difficulty categories. Just so we are all on the same page, machine learning is a lot of math. If numbers or calculus scares you, it will be difficult to learn a lot about this topic. 
+
+## Introduction
+* [MarI/O](https://www.youtube.com/watch?v=qv6UVOQ0F44)
+* http://karpathy.github.io/2016/05/31/rl/
+* http://outlace.com/rlpart3.html
+* http://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html
+
+## Advanced
+* https://yanpanlau.github.io/2016/10/11/Torcs-Keras.html
+* https://pastebin.com/ZZmSNaHX  (Source code for [MarI/O](https://www.youtube.com/watch?v=qv6UVOQ0F44))
