@@ -11,3 +11,5 @@ This is an ever growing list of items of where you can learn more about machine 
 ## Advanced
 * https://yanpanlau.github.io/2016/10/11/Torcs-Keras.html
 * https://pastebin.com/ZZmSNaHX  (Source code for [MarI/O](https://www.youtube.com/watch?v=qv6UVOQ0F44))
+* https://medium.com/emergent-future/simple-reinforcement-learning-with-tensorflow-part-8-asynchronous-actor-critic-agents-a3c-c88f72a5e9f2
+* https://github.com/awjuliani/DeepRL-Agents/blob/master/A3C-Doom.ipynb
