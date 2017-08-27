@@ -18,3 +18,4 @@ This is an ever growing list of items of where you can learn more about machine 
 * https://gist.github.com/GD06/b88d4b20a4587add984323525bbf4be2
 * https://www.tensorflow.org/deploy/distributed
 * https://github.com/tensorflow/tensorflow/issues/10145
+* https://www.tensorflow.org/api_guides/python/train#Distributed_execution
