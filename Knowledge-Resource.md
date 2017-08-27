@@ -19,3 +19,4 @@ This is an ever growing list of items of where you can learn more about machine 
 * https://www.tensorflow.org/deploy/distributed
 * https://github.com/tensorflow/tensorflow/issues/10145
 * https://www.tensorflow.org/api_guides/python/train#Distributed_execution
+* https://github.com/jaesik817/a3c-distributed_tensorflow
