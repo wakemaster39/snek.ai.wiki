@@ -13,3 +13,8 @@ This is an ever growing list of items of where you can learn more about machine 
 * https://pastebin.com/ZZmSNaHX  (Source code for [MarI/O](https://www.youtube.com/watch?v=qv6UVOQ0F44))
 * https://medium.com/emergent-future/simple-reinforcement-learning-with-tensorflow-part-8-asynchronous-actor-critic-agents-a3c-c88f72a5e9f2
 * https://github.com/awjuliani/DeepRL-Agents/blob/master/A3C-Doom.ipynb
+
+## Distributed TensorFlow
+* https://gist.github.com/GD06/b88d4b20a4587add984323525bbf4be2
+* https://www.tensorflow.org/deploy/distributed
+* https://github.com/tensorflow/tensorflow/issues/10145
