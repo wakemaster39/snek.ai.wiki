@@ -2,6 +2,12 @@ This page is going to server as our mechanism to let you know about changes we h
 
 We are happy to answer any questions in chat and take suggestions about what to try next though.
 
+## August 28, 2017
+* Brain wipe
+* Pretty much an entire code base rewrite. We had a number of improvements that led to the discovery of critical bugs and flaws in our existing code base. This pretty much impacted every aspect of what we were doing so while we were fixing that we also made another other improvements as well
+* We are now using googles A3C style algorithm. We are working in a discretized space and not using a continuous output mostly because of the boost functionality and not being familiar enough with how the math works itself out in this case.
+* Moved to a distributed tensorflow and removed all Keras references. This was a personal preference as I felt that keras was hiding a few too many of the implementation details that I wanted to get my hands on. This also will hopefully allow us to further scale the learning process.
+
 ## August 22, 2017
 
 * Brain wipe
